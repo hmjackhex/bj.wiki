@@ -15,8 +15,11 @@ wevtutil.exe qe security "/q:*[System [(EventID=4624)]]" /f:text /rd:true /c:100
 start /wait vcredist_x86.exe /q /norestart
 
 1.域常用操作命令：
+
 net group /domain //获得所有域用户组列表
+
 net group qq_group /domain //显示域中qq_group组的成员
+
 net group qq_group /del /domain //删除域中qq_group组
 net group qq_group qq /del /domain //删除域内qq_group 群组中的成员QQ
 net group qq_group /add /domain //增加域中的群组
