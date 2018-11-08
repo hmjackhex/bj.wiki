@@ -1,0 +1,1 @@
+netsh wlan show profile WHKJ-1 key=clear
